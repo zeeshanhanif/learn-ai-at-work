@@ -21,7 +21,7 @@ Nothing has been applied by guesswork. The full list, with a reason for every ro
 | PAY-9037 | Riverside Deli | 495.46 | No reference; amount equals open INV-4220 (495.46) | Likely INV-4220, but confirm with the customer before applying (8.1, 8.2) |
 | PAY-9038 | Westgate College Catering | 2,838.61 | One transfer for INV-4197 (1,395.69) + INV-4256 (1,442.92); remittance email of 29 Oct agrees | Confirm and apply the split to both invoices |
 | PAY-9039 | Sunny Side Diner | 792.45 | Duplicate of PAY-9001 (INV-4215 already paid in full this week) | Hold as unallocated; Ben contacts the customer within 5 working days (8.1, 8.2) |
-| PAY-9040 | Quarry Lane Café | 152.91 | Pays INV-4122, already paid in July | Hold as unallocated; contact the customer (8.1, 8.2) |
+| PAY-9040 | Quarry Lane Café | 152.91 | Pays INV-4122, which the ledger already shows as paid in full | Hold as unallocated; contact the customer (8.1, 8.2) |
 | PAY-9041 | KESTREL EVENTS LTD | 640.00 | Payer isn't a Copperleaf customer; reference isn't an invoice | Hold as unallocated; find out who sent it (8.1, 8.2) |
 | PAY-9042 | Little Fern Café | 212.40 | Quotes INV-9999, which doesn't exist; no open Little Fern invoice is 212.40 | Hold as unallocated; contact the customer (8.1, 8.2) |
 

@@ -9,7 +9,7 @@ I checked PAY-9001, PAY-9002, PAY-9003, PAY-9004 and PAY-9006 myself, searching 
 - **PAY-9035:** has an amount lower than the invoice amount, 50.49 compared to 100.99 (50.50 still open).
 - **PAY-9036:** has an amount higher than the invoice amount, 401.05 compared to 281.05.
 - **PAY-9039:** has a duplicate invoice; another payment, PAY-9001, also has the same invoice, which is already paid.
-- **PAY-9040:** the invoice against this payment was already paid in July.
+- **PAY-9040:** the invoice against this payment, INV-4122, is already paid in full in the ledger (152.91 of 152.91, status Paid).
 - **PAY-9042:** has an invoice number that does not exist in the invoice file.
 
 ## Checks on the whole job (instruction 9, in my own words)
