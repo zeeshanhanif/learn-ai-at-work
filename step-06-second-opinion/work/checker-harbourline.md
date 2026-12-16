@@ -1,0 +1,33 @@
+# Checker report: total of step-04-three-deliverables/work/claude/figures.csv
+
+Made by `the work-checker skill (scripts/check.py)` on 2026-12-16 14:48. It is a fixed set of rules, with no AI in it: the same files always give the same report. Don't edit this file; run the checker again instead.
+
+**Inputs:** `step-04-three-deliverables/work/claude/figures.csv`; filters: customer_id=C001
+
+## Exceptions to look into (0)
+
+None found. The checker found nothing to look into; you still make the decisions it can't (the policy, the edges, the reader).
+
+## Results
+
+| Measure | Result |
+| --- | --- |
+| Rows in the file | 40 |
+| Rows that pass the filters | 5 |
+| Sum of `amount_open` | 10,211.79 |
+
+**By `age_band`:**
+
+| `age_band` | Rows | Sum of `amount_open` |
+| --- | --- | --- |
+| 1-30 | 2 | 5,098.13 |
+| 31-60 | 2 | 3,698.90 |
+| 61-90 | 1 | 1,414.76 |
+
+## Files read
+
+Each file's size, line count and fingerprint, so you can confirm the checker read your copy:
+
+- `step-04-three-deliverables/work/claude/figures.csv`: 3,192 bytes, 41 lines, sha256 ca24fcbd55bc
+
+Seal (lets `stepcheck` confirm this report is unedited): 070d335c71dc9472

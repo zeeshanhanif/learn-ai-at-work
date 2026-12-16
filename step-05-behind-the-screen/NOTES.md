@@ -1,4 +1,7 @@
-# Step 03 notes: Behind the Screen
+# Step 05 notes: Behind the Screen
+
+Route: Full route
+Hours: in class 0 · at home 2.5 · total 2.5   (studied on my own, so all at home)
 
 ## What I made
 
@@ -25,6 +28,15 @@ Optional ChatGPT part: skipped.
 
 ## Check yourself
 Done on my own, without AI help. This round did not give a score for each exam domain, only an overall score: **100%** (every answer correct). No sections to re-read.
+
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | not scored by domain (100% overall) | none |
+| 2. Output evaluation and quality control | not scored by domain (100% overall) | none |
+| 3. Capability, model and context selection | not scored by domain (100% overall) | none |
+| 4. Workflow design and integration | not scored by domain (100% overall) | none |
+| 5. Configuration and knowledge management | not scored by domain (100% overall) | none |
+| 6. Responsible use, data protection and governance | not scored by domain (100% overall) | none |
 
 ## Time
 About 2.5 hours.

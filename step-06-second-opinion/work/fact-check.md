@@ -58,3 +58,18 @@ Open `copperleaf/policies/credit-and-collections-policy.md` at each section.
 - Anything marked ✗, and what was fixed: none of the figures or policy claims.
 - PDF check (10 December 2026): bank-summary.pdf is 2 pages, so goal criterion 5 (one page) is not met in the PDF. The policy section was shortened, but the doc's table layout still pushes the policy paragraph, signature and sources onto page 2. Accepted as 2 pages; figures in the PDF match this fact-check.
 - Checked by Zeeshan, 10 December 2026
+
+## Rule 6: before and after (added 16 Dec 2026, catch-up after the upstream update)
+
+Rule added to project instructions: "Anything written for someone outside Copperleaf comes with a fact-check list: every figure and policy claim on its own line with its exact source, and a column for the person who checks it."
+
+Test (fresh thread, sees only this message): "write Copperleaf's bank a three-line note on how much customers owe as of 2 November 2026. Use only the files in this folder, no connectors or web search."
+
+- **Before the rule:** a three-line note with my checked figures (36,878.25 owed; 18,028.55 not yet due; 17,765.64 overdue; 1,084.06 disputed), `figures.csv` named, and a paragraph saying where the figures came from. No fact-check list: to check it I would have to find each figure myself. Saved as step-04-three-deliverables/work/bank-note-three-lines.md.
+- **After the rule:** the same figures, plus a 9-line fact-check list below the note: each figure, its exact source and an empty "Checked by" column, with the two backing rows (INV-4141 and INV-4199) quoted from `figures.csv`. Saved as step-04-three-deliverables/work/bank-note-after-rule.md.
+
+## Catch-up checker leads (16 Dec 2026, my findings)
+
+- **checker-figures.md:** the three untraced figures (10,211.79; 5,098.13; 3,698.90) are Harbourline's own totals, shown in checker-harbourline.md, and were already checked in my fact-check rows 12, 15 and 16.
+- 10,211.79 is 27.7% of 36,878.25: checked.
+- Harbourline is the largest customer balance: confirmed.

@@ -1,6 +1,9 @@
-# Step 01: What AI Actually Is
+# Step 01 notes: What AI Actually Is
 
-**Route:** full. **Model for this step's chats:** claude.ai, ordinary and incognito chats outside my project.
+Route: Full route
+Hours: in class 0 · at home 3 · total 3   (studied on my own, so all at home)
+
+**Model for this step's chats:** claude.ai, ordinary and incognito chats outside my project.
 
 ## My answer to Rosa: how "90 days" happened
 
@@ -13,10 +16,14 @@ Ben asked an AI a question it couldn't know: Copperleaf is our own company, so i
 
 ## Check yourself (chapter 0.1, done on my own without AI)
 
-| Domain | Score |
-| --- | --- |
-| Output Evaluation and Quality Control | 100% |
-| Capability, Model, and Context Selection | 100% |
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | not in this round | none |
+| 2. Output evaluation and quality control | 100% | none |
+| 3. Capability, model and context selection | 100% | none |
+| 4. Workflow design and integration | not in this round | none |
+| 5. Configuration and knowledge management | not in this round | none |
+| 6. Responsible use, data protection and governance | not in this round | none |
 
 Sections to re-read: none (no domain under 70%).
 

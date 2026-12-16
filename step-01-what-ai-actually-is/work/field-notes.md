@@ -10,3 +10,12 @@
 | 7a | C001 open invoices, without code | Claude | Yes: invoices.csv | No | 5 (INV-4141, 4161, 4193, 4207, 4238) | My files, read without a tool: a prediction from the text | Yes: my own spreadsheet count is 5. But not safe to rely on: without my count I couldn't know it was right, and on a big file it could slip |
 | 7b | C001 open invoices, by running code | Claude | Yes: invoices.csv | No | 5, same five invoices | My files, counted by code (a tool the harness let it run) | Yes: matches my own spreadsheet count of 5 |
 | 8 | Common payment terms for food and drink wholesalers | Claude | No | Yes | New customers pay upfront (COD, due on receipt); established accounts 7-14 days for fresh goods, 30 days or 30 days end of month for others; 2/10 net 30 discounts; EU caps (30 days perishable, 60 days other); US PACA 10 days. Also brought up Pakistan, which I didn't ask about | Mixed: web for the cited claims; the uncited ones (e.g. 7-14 days for fresh goods, weekly statements) look like training | Partly checked: business.amazon.com does say cash/card on delivery and due on receipt; taulia.com does say EU terms are capped at 60 days. Uncited claims not checked, so not confirmed |
+
+## Rule 1 (added 16 Dec 2026, catch-up after the upstream update)
+
+Rule added to project instructions: "When you answer from a file, name the section and quote the exact line."
+
+| Test | Question (fresh thread, sees only this message) | What came back |
+| --- | --- | --- |
+| Before the rule | When does Copperleaf put an account on hold? | It did not mention the section |
+| After the rule | Same question | It now mentions the section |

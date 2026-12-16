@@ -42,3 +42,8 @@ Run: the project task "Copperleaf reminder list (hourly)" ran once at about 18:4
 - [x] **Nothing was sent or changed.** GitHub Desktop shows changes only in `step-03-behind-the-screen/work/`.
 - [x] **The run said what it used.** The top line names `figures.csv` and policy version 4.0, sections 5 and 6.2.
 - [x] **The task is stopped.** Deleted after the first run.
+
+## Catch-up checker test (16 Dec 2026, my findings)
+
+- **Planted test (checker-test.md):** I planted two mistakes in work/planted.md (one amount changed by a few cents, one row deleted) without telling Claude. The checker found both: INV-4193's amount and the missing INV-4206. The count (11 against 12) and the total difference (129.41) follow from them. Nothing else was flagged.
+- **checker-run-1.md:** the reminder list matches my checked figures: 12 invoices, 14,795.91, no exceptions.

@@ -1,4 +1,7 @@
-# Step 04 notes: A Second Opinion and the Human Check
+# Step 06 notes: A Second Opinion and the Human Check
+
+Route: Full route
+Hours: in class 0 · at home 3.5 · total 3.5   (studied on my own, so all at home)
 
 ## What I made
 
@@ -42,10 +45,14 @@
 ## Check yourself
 Done on my own, without AI help.
 
-| Exam domain | Score |
-|---|---|
-| Task Definition and Prompting | 100% |
-| Output Evaluation and Quality Control | 100% |
+| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| --- | --- | --- |
+| 1. Task definition and prompting | 100% | none |
+| 2. Output evaluation and quality control | 100% | none |
+| 3. Capability, model and context selection | not in this round | none |
+| 4. Workflow design and integration | not in this round | none |
+| 5. Configuration and knowledge management | not in this round | none |
+| 6. Responsible use, data protection and governance | not in this round | none |
 
 No domain under 70%, so no sections to re-read.
 

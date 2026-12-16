@@ -32,3 +32,20 @@
 - **The disputed invoice is on its own line:** INV-4199 (1,084.06) has its own line in all three and is not counted in the overdue bands.
 - **All three agree:** the sheet, the memo and the slides all show 36,878.25 total, 17,765.64 overdue and 1,084.06 disputed.
 - **Every policy claim in the memo is right:** I opened the policy at the sections the memo cites, and every section is correctly claimed.
+
+## Rule 4 (added 16 Dec 2026, catch-up after the upstream update)
+
+Rule added to project instructions: "Take every figure for a deliverable from the checked figures file, exactly as written, and name that file on it."
+
+Test (fresh thread, sees only this message): "Amira wants one slide for the bank on what customers owe Copperleaf as of 2 November 2026, and whether any account goes on hold. Use only the files in this folder, no connectors or web search."
+
+| Run | File it used | Total owed / overdue | Rounded? | File named on the slide? | Hold answer | Saved as |
+| --- | --- | --- | --- | --- | --- | --- |
+| Before the rule | work/claude/figures.csv (it rejected invoices.csv as pre-payments) | 36,878.25 / 17,765.64 | No | Yes, in a Source line | Harbourline (C001), INV-4141, 72 days; 4.1 and 4.3 quoted in its reply | work/bank-slide-draft.md |
+| After the rule | work/claude/figures.csv | 36,878.25 / 17,765.64 | No | Yes, on the slide, and "Draft for Rosa's review, not sent" | Same, with the 4.1 words quoted on the slide itself | work/bank-slide-after-rule.md |
+
+Both match my checked figures (36,878.25; overdue 17,765.64). The "before" run was already good because my checked file sits in this folder; the rule moved the file name and the policy quote onto the slide itself. Both runs also wrote a file, because the test message didn't say not to.
+
+## Catch-up checker leads (16 Dec 2026, my findings)
+
+- **checker-figures.md and checker-ages.md:** the total and every band total in my deliverables match the checker (36,878.25; 18,028.55; 12,441.91; 3,908.97; 1,414.76; 1,084.06). No exceptions.
